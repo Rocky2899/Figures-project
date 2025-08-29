@@ -21,10 +21,10 @@ public class Circle
      */
     public Circle()
     {
-        diameter = 68;
-        xPosition = 230;
-        yPosition = 90;
-        color = "blue";
+        diameter = 88;
+        xPosition = 310;
+        yPosition = 30;
+        color = "yellow";
     }
 
     /**

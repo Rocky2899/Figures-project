@@ -42,3 +42,5 @@ A good second project to look at after this is "picture", which adds a class
 to those ones in this project. That class (named "Picture") uses the shapes
 to draw a picture. It can be used to experiment with coding.
 I am now adding some stuff to the README file.
+Q2:It goes down twice.It disappear.
+Q6:It says error:symbol cannot be find.
